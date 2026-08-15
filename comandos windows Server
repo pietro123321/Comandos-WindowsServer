@@ -1,0 +1,81 @@
+COMANDOS CMD - 
+
+help: Mostra uma Lista de comandos disponíveis e localizar comandos.
+
+help dir:
+ 
+cls: limpa toda ela do prompt
+ 
+echo: exibe uma mensagem na tela 
+"echo (Frase aqui)"
+
+
+( LEI DA PROTEÇÃO DE DADOS ) 
+echo off: Oculta a exibição dos comandos durante a exibição dos scripts 
+
+
+(Importante trabalhar com infraestrutura) 
+
+ver: Mostra a versão do Windows 
+winver: Abre uma janela com informações da versão o Windows 
+hostname: Mostra o Nome do computador/Servidor
+whoami: Mostra qual usuário está conectado
+
+whoami /user: Mostra o usuário e seu identificador de segurança. 
+
+date /t: Mostra a data atual.
+time /t: Mostra a hora atual. 
+
+title servidor Windows: ALtera o titulo da cmd ( altera nome da aba) 
+
+color op ou/help: mostra lista de cores para nosso prompt
+0(número da cor)
+
+doskey: Permite recursos de edição e histórico de comandos
+
+more: Exibe resultados grandes páginas por páginas
+
+( seta para cima e baixo) : histórico dos comandos usados 
+
+doskey /history: Mostra comandos digitados anteriormente na sessão
+
+shutdown /?: Mostra a ajuda do comando de desligamento e se tá tudo funcionando 
+
+shutdown /a: faz o desligamento de máquinas, com o ip da máquina, usando como ip local
+
+type arquivo.txt:Mostra o conteúdo de um arquivo de texto
+
+find "Windows" aequivo.txt: Procura uma palavra dentro de um arquivo.
+
+findstr "erro" log.txt: Pesquisa textos usando recursos mais avançados.
+
+dir: Mostra lista de arquivos e pastas ( data/ hora , e oq foi mexido, instalado)
+
+CD: Mostra o diretório atual 
+
+mkdir projetos: Também cria diretório
+
+rd pastaTeste
+rd pasta
+rd projetos : Remove uma pasta Vazia
+
+--------COMANDOS DE REDE--------
+
+ipconfig: Mostra as principais informações de Rede.
+
+ipconfig /all : Mostra informações completas da rede
+
+ipconfig /flushdns: Limpa o cache DNS do computador
+
+ipconfig /renew: Solicita uma nova configuração IP através do DHCP
+
+ping: testa a comunicação com outro equipamento (Velocidade da internet - se aumentar trava tudo, baixo bom) 
+
+tracert: Mostra o caminho que os pacotes percorrem até um destino.
+
+nslookup:consulta informações de DNS.
+
+getmac: Mostra o endereço mac das interfaces de rede
+
+route print: Mostra a tabela de roteamento do servidor.
+
